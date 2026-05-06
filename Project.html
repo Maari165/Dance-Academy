@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narendra Dance Academy</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fdf6f0;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #ff4081;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #ff80ab;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://ministerial-fuchsia-c9obp9hslj-ovvaf5pm92.edgeone.dev/Narendra.jpg') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px #000;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    /* About Section */
+    .about {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #e91e63;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Registration Form */
+    .registration {
+      background-color: #fff0f6;
+      padding: 40px 20px;
+    }
+
+    .registration h2 {
+      text-align: center;
+      color: #d81b60;
+      margin-bottom: 20px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #ff4081;
+    }
+
+    button {
+      width: 100%;
+      background-color: #ff4081;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #e91e63;
+    }
+
+    /* Footer */
+    footer {
+      background-color:blue;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    Narendra Dance Academy
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Classes</a>
+    <a href="#">Register</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div>Dance with Passion, Grace, and Rhythm</div>
+  </div>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to Narendra Dance Academy! We offer training in classical, hip-hop, contemporary, and Bollywood dance styles. 
+      Our mission is to inspire creativity, confidence, and expression through the art of dance.
+    </p>
+  </section>
+
+  <!-- Registration Form -->
+  <section class="registration">
+    <h2>Join Our Academy</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" placeholder="Enter your age" required>
+
+      <label for="style">Preferred Dance Style:</label>
+      <select id="style" name="style">
+        <option value="hiphop">Hip-Hop</option>
+        <option value="classical">Classical</option>
+        <option value="bollywood">Bollywood</option>
+        <option value="contemporary">Contemporary</option>
+      </select>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="3" placeholder="Your message (optional)"></textarea>
+
+      <button type="submit">Register Now</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Narendra Dance Academy | Designed with ♥ for You
+  </footer>
+</body>
+</html>
